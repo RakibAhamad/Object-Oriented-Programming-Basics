@@ -29,10 +29,10 @@ class Email:
         host = "smtp.gmail.com"
         port = 465
 
-        username = "sinahasan12456789@gmail.com"
-        password = "xdzt qvhd cobu gcjj"
+        username = "dummy@gmail.com"
+        password = " "
 
-        receiver = "sinahasan12456789@gmail.com"
+        receiver = "dummy@gmail.com"
         context = ssl.create_default_context()
 
         with smtplib.SMTP_SSL(host, port, context=context) as server:
